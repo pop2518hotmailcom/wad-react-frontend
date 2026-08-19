@@ -1,7 +1,6 @@
 //src/Item.jsx
 
 import { useEffect, useRef, useState } from "react";
-import { API_URL } from "./constant";
 import Typography from "@mui/material/Typography";
 import Card from "@mui/material/Card";
 import { DataGrid } from "@mui/x-data-grid";
@@ -18,6 +17,8 @@ import FormControl from "@mui/material/FormControl";
 import InputLabel from "@mui/material/InputLabel";
 import IconButton from "@mui/material/IconButton";
 import DeleteIcon from "@mui/icons-material/Delete";
+
+const API_URL = import.meta.env.VITE_API_URL;
 
 export default function Item() {
   const [items, setItems] = useState([]);
